@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammad Rasel — Territory Officer Candidate</title>
+<meta name="description" content="Portfolio of Mohammad Rasel, Territory Officer candidate — sales, distribution & field relationship management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:      #EFE8D8;
+    --paper-2:    #E5DCC6;
+    --ink:        #2B2620;
+    --navy:       #1C2B45;
+    --route:      #2F5233;
+    --route-soft: #4C6E4F;
+    --stamp:      #B5482A;
+    --gold:       #C89B3C;
+    --line:       #d8cdb0;
+    --max: 880px;
+  }
+
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; }
+  }
+
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 500px at 10% -10%, rgba(47,82,51,0.05), transparent),
+      var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{ color:inherit; }
+  a:focus-visible, button:focus-visible{
+    outline:3px solid var(--stamp);
+    outline-offset:3px;
+  }
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.18em;
+    text-transform:uppercase;
+    color:var(--route);
+    font-weight:600;
+  }
+
+  h1,h2,h3{
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.01em;
+    margin:0;
+    color:var(--navy);
+  }
+
+  /* ---------- Header nav ---------- */
+  .topbar{
+    position:sticky; top:0; z-index:50;
+    background:rgba(239,232,216,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    max-width:var(--max); margin:0 auto; padding:14px 24px;
+    display:flex; align-items:center; justify-content:space-between;
+  }
+  .brandmark{
+    font-family:'Oswald', sans-serif; font-weight:600; font-size:1rem;
+    letter-spacing:0.06em; text-transform:uppercase; color:var(--navy);
+    text-decoration:none;
+  }
+  .brandmark span{ color:var(--stamp); }
+  .topnav{ display:flex; gap:22px; font-family:'IBM Plex Mono', monospace; font-size:0.75rem; }
+  .topnav a{ text-decoration:none; color:var(--ink); opacity:0.75; letter-spacing:0.02em; }
+  .topnav a:hover{ opacity:1; color:var(--route); }
+  @media (max-width:640px){ .topnav{ display:none; } }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    max-width:var(--max); margin:0 auto; padding:70px 24px 40px;
+  }
+  .hero-tag{ margin-bottom:14px; }
+  .hero h1{
+    font-size:clamp(2.6rem, 8vw, 4.6rem);
+    line-height:0.98;
+    font-weight:700;
+  }
+  .hero .role{
+    font-family:'Oswald', sans-serif;
+    font-size:clamp(1rem, 2.4vw, 1.3rem);
+    color:var(--route);
+    font-weight:500;
+    margin-top:10px;
+    text-transform:uppercase;
+    letter-spacing:0.04em;
+  }
+  .hero p.lede{
+    max-width:60ch; margin:22px 0 0; font-size:1.02rem; color:var(--ink); opacity:0.92;
+  }
+
+  .cta-row{ display:flex; gap:14px; flex-wrap:wrap; margin-top:28px; }
+  .btn{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.8rem; letter-spacing:0.04em;
+    padding:12px 20px; border-radius:2px;
+    text-decoration:none; display:inline-flex; align-items:center; gap:8px;
+    border:1.5px solid var(--navy);
+    transition:transform .15s ease, background .15s ease, color .15s ease;
+  }
+  .btn-solid{ background:var(--navy); color:var(--paper); }
+  .btn-solid:hover{ background:var(--route); border-color:var(--route); transform:translateY(-2px); }
+  .btn-ghost{ background:transparent; color:var(--navy); }
+  .btn-ghost:hover{ background:var(--navy); color:var(--paper); transform:translateY(-2px); }
+
+  /* stat strip like a signpost */
+  .stats{
+    max-width:var(--max); margin:34px auto 0; padding:0 24px;
+    display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+    border-top:1.5px solid var(--navy); border-bottom:1.5px solid var(--navy);
+  }
+  .stat{
+    padding:16px 14px; border-right:1px solid var(--line);
+    text-align:center;
+  }
+  .stat:last-child{ border-right:none; }
+  .stat .num{ font-family:'Oswald',sans-serif; font-weight:700; font-size:1.5rem; color:var(--stamp); }
+  .stat .lbl{ font-family:'IBM Plex Mono', monospace; font-size:0.66rem; letter-spacing:0.06em; text-transform:uppercase; opacity:0.75; margin-top:4px; }
+  @media (max-width:640px){
+    .stats{ grid-template-columns:repeat(2,1fr); }
+    .stat{ border-bottom:1px solid var(--line); }
+  }
+
+  /* ---------- Route / beat plan ---------- */
+  .route-wrap{ max-width:var(--max); margin:0 auto; padding:60px 24px 100px; position:relative; }
+
+  .route-line{
+    position:absolute; left:38px; top:70px; bottom:60px; width:2px;
+    background-image:linear-gradient(var(--route-soft) 65%, transparent 0%);
+    background-size:2px 12px; background-repeat:repeat-y;
+  }
+  @media (max-width:640px){ .route-line{ left:22px; } }
+
+  .stop{
+    position:relative;
+    padding-left:88px;
+    margin-bottom:58px;
+    opacity:0; transform:translateY(18px);
+    transition:opacity .6s ease, transform .6s ease;
+  }
+  .stop.in-view{ opacity:1; transform:translateY(0); }
+  @media (max-width:640px){ .stop{ padding-left:56px; } }
+
+  .stop-marker{
+    position:absolute; left:18px; top:2px;
+    width:42px; height:42px; border-radius:50%;
+    background:var(--paper); border:2px solid var(--route);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'IBM Plex Mono', monospace; font-weight:600; font-size:0.8rem;
+    color:var(--route);
+  }
+  .stop.in-view .stop-marker{
+    background:var(--route); color:var(--paper);
+    transition:background .4s ease .1s, color .4s ease .1s;
+  }
+  @media (max-width:640px){
+    .stop-marker{ left:2px; width:34px; height:34px; font-size:0.68rem; }
+  }
+
+  .stop-eyebrow{ margin-bottom:6px; }
+  .stop h2{ font-size:clamp(1.3rem, 3.4vw, 1.7rem); margin-bottom:14px; }
+
+  .stop-body p{ margin:0 0 12px; max-width:66ch; }
+
+  /* strength grid */
+  .strength-grid{
+    display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:6px;
+  }
+  @media (max-width:640px){ .strength-grid{ grid-template-columns:1fr; } }
+  .strength-card{
+    border:1px solid var(--line); background:var(--paper-2);
+    padding:16px 18px; border-left:3px solid var(--gold);
+  }
+  .strength-card h3{
+    font-size:0.92rem; text-transform:none; letter-spacing:0; color:var(--navy);
+    font-family:'IBM Plex Sans', sans-serif; font-weight:600; margin-bottom:6px;
+  }
+  .strength-card p{ font-size:0.9rem; margin:0; opacity:0.9; }
+
+  /* experience card */
+  .job-card{
+    border:1px solid var(--line); background:var(--paper-2); padding:20px 22px;
+  }
+  .job-head{ display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:6px 14px; margin-bottom:12px; }
+  .job-title{ font-family:'Oswald', sans-serif; font-weight:600; font-size:1.05rem; color:var(--navy); text-transform:none; }
+  .job-org{ font-size:0.9rem; opacity:0.8; font-style:italic; }
+  .job-date{ font-family:'IBM Plex Mono', monospace; font-size:0.78rem; color:var(--stamp); font-weight:600; }
+  ul.duty{ margin:0; padding-left:20px; }
+  ul.duty li{ margin-bottom:8px; font-size:0.94rem; }
+  ul.duty li::marker{ color:var(--stamp); }
+
+  /* projects */
+  .proj-grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  @media (max-width:640px){ .proj-grid{ grid-template-columns:1fr; } }
+  .proj-card{ border:1px solid var(--line); background:var(--paper-2); padding:18px; }
+  .proj-card h3{
+    font-family:'Oswald', sans-serif; text-transform:none; font-size:1rem; color:var(--navy); margin-bottom:6px;
+  }
+  .proj-card p{ font-size:0.88rem; margin:0; opacity:0.88; }
+  .proj-tag{
+    display:inline-block; margin-top:10px; font-family:'IBM Plex Mono', monospace;
+    font-size:0.66rem; letter-spacing:0.04em; text-transform:uppercase;
+    background:rgba(47,82,51,0.1); color:var(--route); padding:3px 8px; border-radius:2px;
+  }
+
+  /* education */
+  .edu-row{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 20px; padding:14px 0; border-bottom:1px dashed var(--line); }
+  .edu-row:last-child{ border-bottom:none; }
+  .edu-name{ font-weight:600; color:var(--navy); }
+  .edu-school{ font-size:0.88rem; opacity:0.8; }
+  .edu-score{ font-family:'IBM Plex Mono', monospace; font-size:0.85rem; color:var(--stamp); }
+
+  /* achievements */
+  .stamp-row{ display:flex; flex-wrap:wrap; gap:12px; margin-top:6px; }
+  .stamp-pill{
+    border:1.5px dashed var(--stamp); color:var(--stamp);
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem;
+    padding:8px 14px; border-radius:20px; transform:rotate(-1deg);
+  }
+  .stamp-pill:nth-child(even){ transform:rotate(1deg); }
+
+  /* footer */
+  footer{
+    background:var(--navy); color:var(--paper);
+    padding:60px 24px 40px;
+  }
+  .footer-inner{ max-width:var(--max); margin:0 auto; text-align:center; }
+  footer .eyebrow{ color:var(--gold); }
+  footer h2{ color:var(--paper); font-size:clamp(1.6rem,5vw,2.4rem); margin:10px 0 16px; }
+  footer p{ opacity:0.85; max-width:52ch; margin:0 auto 26px; }
+  .footer-cta{ display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+  .footer-cta .btn-solid{ background:var(--stamp); border-color:var(--stamp); color:var(--paper); }
+  .footer-cta .btn-solid:hover{ background:var(--gold); border-color:var(--gold); color:var(--navy); }
+  .footer-cta .btn-ghost{ border-color:var(--paper); color:var(--paper); }
+  .footer-cta .btn-ghost:hover{ background:var(--paper); color:var(--navy); }
+  .footer-meta{ margin-top:40px; font-family:'IBM Plex Mono', monospace; font-size:0.72rem; opacity:0.55; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a class="brandmark" href="#top">RASEL<span>.</span></a>
+    <nav class="topnav">
+      <a href="#objective">Objective</a>
+      <a href="#strengths">Strengths</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="hero-tag eyebrow">Beat Plan — Territory Officer Application</div>
+  <h1>Mohammad Rasel</h1>
+  <div class="role">Territory Officer Candidate — Sales &amp; Distribution</div>
+  
+  <div class="cta-row">
+    <a class="btn btn-solid" href="Mohammad_Rasel_Territory_Officer_Resume.pdf" download>↓ Download Resume</a>
+    <a class="btn btn-ghost" href="mailto:al.mamun253@gmail.com">Email Me</a>
+    <a class="btn btn-ghost" href="tel:+8801571309047">Call</a>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="stat"><div class="num"></div><div class="lbl"> Client-Facing</div></div>
+  <div class="stat"><div class="num">200+</div><div class="lbl">Problems Solved</div></div>
+  <div class="stat"><div class="num">2</div><div class="lbl">Languages Fluent</div></div>
+  <div class="stat"><div class="num">Dhaka</div><div class="lbl">Based · Field-Ready</div></div>
+</div>
+
+<main class="route-wrap">
+  <div class="route-line" aria-hidden="true"></div>
+
+  <section class="stop" id="objective">
+    <div class="stop-marker">01</div>
+    <div class="stop-eyebrow eyebrow">Stop 01</div>
+    <h2>Objective</h2>
+    <div class="stop-body">
+      <p>
+        Energetic and disciplined BSc graduate seeking to launch a career as a Territory Officer in FMCG sales. Nearly five years of direct client-facing experience have built strong communication, relationship-management, and target-driven habits. Comfortable working independently under pressure, committed to consistent field presence, and eager to grow long-term within distribution and retail sales operations.
+      </p>
+    </div>
+  </section>
+
+  <section class="stop" id="strengths">
+    <div class="stop-marker">02</div>
+    <div class="stop-eyebrow eyebrow">Stop 02</div>
+    <h2>Key Strengths</h2>
+    <div class="strength-grid">
+      <div class="strength-card">
+        <h3>Relationship &amp; Client Management</h3>
+        <p>Five years building trust-based relationships with students and guardians — directly transferable to distributor and retailer relationship-building.</p>
+      </div>
+      <div class="strength-card">
+        <h3>Target-Driven &amp; Accountable</h3>
+        <p>Independently managed schedules, assessments, and progress goals; comfortable being measured against clear, recurring targets.</p>
+      </div>
+      <div class="strength-card">
+        <h3>Communication &amp; Negotiation</h3>
+        <p>Fluent in Bengali and English, spoken and written. Skilled at explaining, persuading, and resolving concerns across audiences.</p>
+      </div>
+      <div class="strength-card">
+        <h3>Composure Under Pressure</h3>
+        <p>Maintained performance through high-stakes exam periods and demanding stakeholder expectations.</p>
+      </div>
+      <div class="strength-card">
+        <h3>Analytical &amp; Numerical Ability</h3>
+        <p>Strong quantitative reasoning, shown through 200+ solved problems on competitive programming platforms and data-driven project work.</p>
+      </div>
+      <div class="strength-card">
+        <h3>Field-Ready</h3>
+        <p>Willing and able to travel extensively; self-motivated and disciplined without close supervision.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stop" id="experience">
+    <div class="stop-marker">03</div>
+    <div class="stop-eyebrow eyebrow">Stop 03</div>
+    <h2>Experience</h2>
+    <div class="job-card">
+      <div class="job-head">
+        <div>
+          <div class="job-title">Physics &amp; ICT Instructor</div>
+          <div class="job-org">Private Coaching Centre, Dhaka</div>
+        </div>
+        <div class="job-date">2021 – 2024</div>
+      </div>
+      <ul class="duty">
+        <li>Built and sustained strong working relationships with students and guardians through regular, clear, face-to-face communication — the same relationship-management skill required for distributor and retailer coverage.</li>
+        <li>Independently managed schedules, assessments, and progress tracking for multiple learners simultaneously, reflecting reliability, organization, and self-driven accountability.</li>
+        <li>Consistently met expected outcomes under recurring deadlines and evaluation periods, comparable to hitting monthly and quarterly targets.</li>
+        <li>Maintained composure and problem-solved in real time while handling demanding expectations from parents — direct experience defusing and resolving client concerns.</li>
+        <li>Sustained a client base over nearly five years, demonstrating long-term commitment, consistency, and dependability valued in territory ownership.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stop" id="projects">
+    <div class="stop-marker">04</div>
+    <div class="stop-eyebrow eyebrow">Stop 04</div>
+    <h2>Academic &amp; Technical Projects</h2>
+    <div class="proj-grid">
+      <div class="proj-card">
+        <h3>FinPilot</h3>
+        <p>Full-stack personal finance tracking platform with authenticated access and real-time visual reporting on income vs. expenses.</p>
+        <span class="proj-tag">Structured thinking</span>
+      </div>
+      <div class="proj-card">
+        <h3>Arcadex GameHub</h3>
+        <p>Secure, rate-limited web application with authentication controls — awareness of operational security and risk mitigation.</p>
+        <span class="proj-tag">Process discipline</span>
+      </div>
+      <div class="proj-card">
+        <h3>AppVerse</h3>
+        <p>Web application optimized for performance and efficient data handling — a problem-solving and process-improvement mindset.</p>
+        <span class="proj-tag">Quick learner</span>
+      </div>
+      <div class="proj-card">
+        <h3>Why it matters here</h3>
+        <p>Same discipline used to master new systems independently — applied to mastering new product lines, territory data, and reporting tools.</p>
+        <span class="proj-tag">Field-transferable</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="stop" id="education">
+    <div class="stop-marker">05</div>
+    <div class="stop-eyebrow eyebrow">Stop 05</div>
+    <h2>Education</h2>
+    <div class="edu-row">
+      <div>
+        <div class="edu-name">BSc in Computer Science &amp; Engineering</div>
+        <div class="edu-school">Ahsanullah University of Science &amp; Technology</div>
+      </div>
+      <div class="edu-score">CGPA 2.73 / 4.00</div>
+    </div>
+    <div class="edu-row">
+      <div>
+        <div class="edu-name">Higher Secondary Certificate</div>
+        <div class="edu-school">Notre Dame College</div>
+      </div>
+      <div class="edu-score">GPA 5.00 / 5.00</div>
+    </div>
+  </section>
+
+  <section class="stop" id="achievements">
+    <div class="stop-marker">06</div>
+    <div class="stop-eyebrow eyebrow">Stop 06</div>
+    <h2>Achievements</h2>
+    <div class="stamp-row">
+      <div class="stamp-pill">✓ ACM ICPC Dhaka Regional Preliminary Contest</div>
+      <div class="stamp-pill">✓ Intra-AUST Programming Contest</div>
+      <div class="stamp-pill">✓ 200+ problems — LeetCode, Codeforces, CodeChef</div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="footer-inner">
+    <div class="eyebrow">End of Route</div>
+    <h2>Ready to Cover Your Territory</h2>
+    <p>Based in Khilgaon, Dhaka — available immediately, willing to travel extensively across any assigned territory in Bangladesh.</p>
+    <div class="footer-cta">
+      <a class="btn btn-solid" href="mailto:al.mamun253@gmail.com">al.mamun253@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+8801571309047">+880 1571 309047</a>
+    </div>
+    <div class="footer-meta">Khilgaon, Dhaka, Bangladesh · Mohammad Rasel © 2026</div>
+  </div>
+</footer>
+
+<script>
+  const stops = document.querySelectorAll('.stop');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if(e.isIntersecting){
+        e.target.classList.add('in-view');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.18, rootMargin: '0px 0px -60px 0px' });
+  stops.forEach(s => io.observe(s));
+</script>
+
+</body>
+</html>
